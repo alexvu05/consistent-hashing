@@ -1,0 +1,2 @@
+- Implementation of Consistent Hashing using Java
+- Read more about Consistent Hashing and its application [here](https://en.wikipedia.org/wiki/Consistent_hashing)
